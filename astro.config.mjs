@@ -8,5 +8,7 @@ export default defineConfig({
   // the real pages. Always linking to `/x/` reaches `x/index.html` directly.
   trailingSlash: "always",
   integrations: [sitemap()],
-  image: { layout: "constrained", responsiveStyles: true },
+  // Readable output, so the committed docs/ can be read and diffed.
+  compressHTML: false,
+  vite: { build: { cssMinify: false } },
 });

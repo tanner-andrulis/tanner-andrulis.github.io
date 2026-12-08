@@ -11,19 +11,24 @@ import { figure, posts } from "../lib/posts";
     <Image src={profile} alt="Tanner Andrulis" loading="eager" />
     <div class="bio">
       <h1>Tanner Andrulis</h1>
-      <p class="role">Ph.D. Student, MIT EECS &middot; EEMS Group</p>
+      <p class="role">Ph.D. Candidate, MIT EECS &middot; EEMS Group</p>
       <p>
-        I'm a fifth-year Ph.D. student at MIT, advised by Profs. <a
+        I'm a Ph.D. candidate at MIT, advised by Profs. <a
           href="https://eems.mit.edu/">Vivienne Sze</a
-        > and <a href="https://people.csail.mit.edu/emer/">Joel Emer</a>.
+        > and <a href="https://people.csail.mit.edu/emer/">Joel Emer</a>, graduating in
+        Spring 2027. I'm seeking industry roles in ML accelerator architecture, performance
+        modeling, and hardware-software co-design.
       </p>
       <p>
-        My research is in the modeling and design of specialized accelerators for machine
-        learning. My work has covered novel compute paradigms, including analog,
-        compute-in-memory, optical, and superconducting accelerators. Currently I'm
-        building tools that optimally schedule deep neural network workloads onto
-        specialized accelerators, and applying those tools to novel and heterogeneous
-        systems.
+        My Ph.D. projects span the hardware stack, including novel analog,
+        compute-in-memory, optical, and superconducting accelerators, optimal mapping of
+        workloads onto hardware, and hardware architecture exploration. My modeling and
+        mapping work is integrated into <a href="/posts/2026_accelforge/">AccelForge</a>, an
+        accelerator modeling framework that I co-created. AccelForge models AI accelerators
+        from circuits up through architecture and workloads, and is the only such framework
+        whose mappers guarantee optimal mappings (&gt;10,000&times; faster than prior
+        tools). It is already in use by multiple research groups in both industry and
+        academia.
       </p>
     </div>
   </section>
@@ -38,7 +43,7 @@ import { figure, posts } from "../lib/posts";
           <li class:list={["pub", { "no-figure": !fig }]}>
             {fig && (
               <div class="pub-figure">
-                <Image src={fig} alt="" fit="contain" loading="lazy" />
+                <Image src={fig} alt="" loading="lazy" />
               </div>
             )}
             <div>
